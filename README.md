@@ -8,5 +8,5 @@ I’m a **Senior Software Engineer** with experience across **full-stack develop
 
 - 🔭 **Focus:** Cloud-native platforms, SLO-driven observability, CI/CD automation, and AI-assisted workflows
 - 🛠️ **Cloud & Infra:** Azure, AWS, Kubernetes, Docker, Terraform, Prometheus, Grafana
-- 💻 **Languages & Frameworks:** Python, Bash/PowerShell, TypeScript/JavaScript, React, Node.js, Django, .NET/C#
+- 💻 **Languages & Frameworks:** Python, Bash/PowerShell, JavaScript/TypeScript, React, Node.js, Django, .NET/C#
 - 🗄️ **Data:** PostgreSQL, MS SQL Server, MongoDB, Redis
